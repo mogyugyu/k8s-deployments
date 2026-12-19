@@ -28,7 +28,7 @@ spec:
                       - oracle
       containers:
         - name: om-edge
-          image: ghcr.io/discordjs-japan/om:edge@sha256:d0e0bd365686cc18f28c60ade64b94b7cae132c3bf37e0c2037a66f401546f75
+          image: ghcr.io/discordjs-japan/om:edge@sha256:792dc3faa90f1b8b76a9647a1b36fff83b8977ad2a2602cf84031d4270c97dd7
           imagePullPolicy: IfNotPresent # because digest pinning
           env:
             - name: LOG_LEVEL
